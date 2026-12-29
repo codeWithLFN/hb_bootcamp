@@ -1,4 +1,8 @@
-# Getting Started with Create React App
+# Bowling Score App
+
+React client for Team B's bowling-score challenge. The [Java backend](../BootCamp/) is a separate Gradle project. Install dependencies in this directory with `npm ci`.
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 

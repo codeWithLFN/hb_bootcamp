@@ -1,5 +1,7 @@
 # PopTwitterApp
 
+Angular client for the bootcamp's Twitter-feed exercise, with login, feed, create-post and user-post views. For API operations, run the [Spring Boot backend](../pop-twitter/) separately. Install dependencies in this directory with `npm ci`.
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.19.
 
 ## Development server
